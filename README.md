@@ -21,7 +21,7 @@ This project is dedicated to constructing a multimodal MRI habitat atlas, focusi
 
 3. Launch Jupyter Notebook:：`jupyter notebook`
 
-## 核心功能说明：
+## Core Function Description：
 
 1_model_med.get_model(name): 
 - Description: Returns an instance of a machine learning model configured based on the input model name. Supports multiple algorithms (e.g., SVC, DT, LR).
